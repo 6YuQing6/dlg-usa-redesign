@@ -184,6 +184,19 @@ a:focus-visible,
   margin: 0;
 }
 
+.site-header-banner {
+  width: 100%;
+  background: #B06028;
+}
+
+.site-header-banner h1 {
+  margin: 0;
+  padding: 8px 0.67em;
+  font-size: var(--font-size-h1);
+  color: #fff;
+  text-align: left;
+}
+
 .site-header-content {
   display: flex;
   align-items: center;
